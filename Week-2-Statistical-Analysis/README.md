@@ -3,6 +3,18 @@
 ## Project Overview
 This project focuses on analyzing cleaned HR employee data to identify patterns, trends, and relationships that support HR decision-making.
 
+## Dataset Generation and Preparation Methodology
+
+The project uses 100 fictional HR employee records created for educational and analytical purposes.
+
+The dataset contains 10 attributes, including employee details, department, salary, experience, performance rating, and attendance percentage.
+
+The original dataset contained 101 rows, including one duplicate record. During Week 1, data cleaning was performed using Python and Pandas to handle duplicate records, missing values, inconsistent formatting, and invalid entries.
+
+The cleaned dataset containing 100 unique employee records was used for Week 2 statistical analysis.
+
+**Note:** The original record-generation code was not available, so the exact randomization method could not be verified.
+
 ## Tools Used
 - Python
 - Google Colab
