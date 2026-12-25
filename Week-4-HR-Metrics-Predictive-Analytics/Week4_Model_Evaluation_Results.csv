@@ -1,0 +1,6 @@
+Metric,Cross_Validation_Mean,Test_Set
+Accuracy,0.8801,0.8673
+Precision,0.6446,0.6111
+Recall,0.5842,0.4681
+F1 Score,0.6098,0.5301
+ROC-AUC,0.8359,0.814
